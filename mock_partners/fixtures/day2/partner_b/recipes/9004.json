@@ -1,0 +1,24 @@
+{
+  "recipe_id": 9004,
+  "kind": "recipe",
+  "updated": "2026-12-09T09:15:00Z",
+  "status": "published",
+  "headline": "Garlic Butter Rice",
+  "ingredients": [
+    "1 cup rice",
+    "2 cloves garlic",
+    "1 tbsp butter"
+  ],
+  "instructions": [
+    {
+      "text": "Rinse the rice"
+    },
+    {
+      "text": "Fry garlic in butter",
+      "image": "{{BASE_URL}}/partner-b-cdn/img/9004-2.jpg?signed_url_expires_in=1_hour&signature=c9d8e7"
+    },
+    {
+      "text": "Simmer rice for 15 minutes"
+    }
+  ]
+}

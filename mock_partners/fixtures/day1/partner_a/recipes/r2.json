@@ -1,0 +1,11 @@
+{
+  "id": "r2",
+  "type": "document",
+  "modified_at": "2026-10-18T09:12:44Z",
+  "title": "Grandma's Stew",
+  "summary": "A slow cooked beef stew",
+  "attachment": {
+    "filename": "stew.pdf",
+    "url": "{{BASE_URL}}/partner-a/files/stew.pdf?signed_url_expires_in=1_hour&signature=2d6b0e4f1a"
+  }
+}

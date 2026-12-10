@@ -1,0 +1,16 @@
+{
+  "page": 1,
+  "next_page": 2,
+  "items": [
+    {
+      "id": "r1",
+      "type": "card",
+      "modified_at": "2026-12-09T10:00:00Z"
+    },
+    {
+      "id": "r3",
+      "type": "card",
+      "modified_at": "2026-11-05T08:00:00Z"
+    }
+  ]
+}

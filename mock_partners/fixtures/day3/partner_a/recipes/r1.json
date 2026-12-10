@@ -1,0 +1,27 @@
+{
+  "id": "r1",
+  "type": "card",
+  "modified_at": "2026-12-09T10:00:00Z",
+  "name": "Fluffy Pancakes",
+  "ingredients": [
+    {
+      "quantity": "2 cups",
+      "item": "flour"
+    },
+    {
+      "quantity": "2",
+      "item": "eggs"
+    },
+    {
+      "quantity": "1 tsp",
+      "item": "baking powder"
+    }
+  ],
+  "steps": [
+    "Mix everything",
+    "Cook on a hot pan"
+  ],
+  "photo_urls": [
+    "{{BASE_URL}}/partner-a/files/pancakes-2.jpg?signed_url_expires_in=1_hour&signature=0c4d5e6f7a"
+  ]
+}

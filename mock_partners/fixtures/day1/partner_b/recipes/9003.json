@@ -1,0 +1,17 @@
+{
+  "recipe_id": 9003,
+  "kind": "pdf",
+  "updated": "2026-11-21T12:00:00Z",
+  "status": "published",
+  "headline": "Weeknight Dinners",
+  "files": [
+    {
+      "name": "weeknight.pdf",
+      "link": "{{BASE_URL}}/partner-b-cdn/docs/weeknight.pdf?signed_url_expires_in=1_hour&signature=b1c2d3"
+    },
+    {
+      "name": "shopping-list.pdf",
+      "link": "{{BASE_URL}}/partner-b-cdn/docs/shopping-list.pdf?signed_url_expires_in=1_hour&signature=e4f5a6"
+    }
+  ]
+}

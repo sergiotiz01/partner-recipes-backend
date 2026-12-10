@@ -1,0 +1,13 @@
+{
+  "recipe_id": 9002,
+  "kind": "pdf",
+  "updated": "2026-11-19T17:45:10Z",
+  "status": "archived",
+  "headline": "Holiday Cookie Collection",
+  "files": [
+    {
+      "name": "cookies.pdf",
+      "link": "{{BASE_URL}}/partner-b-cdn/docs/cookies.pdf?signed_url_expires_in=1_hour&signature=f3e9b2"
+    }
+  ]
+}

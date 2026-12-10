@@ -1,0 +1,21 @@
+{
+  "id": "r3",
+  "type": "card",
+  "modified_at": "2026-11-05T08:00:00Z",
+  "name": "Tomato Soup",
+  "ingredients": [
+    {
+      "quantity": "6",
+      "item": "tomatoes"
+    },
+    {
+      "quantity": "1 cup",
+      "item": "stock"
+    }
+  ],
+  "steps": [
+    "Roast the tomatoes",
+    "Blend with the stock"
+  ],
+  "photo_urls": []
+}

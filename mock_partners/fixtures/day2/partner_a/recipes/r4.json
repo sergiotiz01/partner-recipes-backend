@@ -1,0 +1,11 @@
+{
+  "id": "r4",
+  "type": "document",
+  "modified_at": "2026-12-08T16:20:00Z",
+  "title": "Sourdough Guide",
+  "summary": "Starter to loaf in three days",
+  "attachment": {
+    "filename": "sourdough.pdf",
+    "url": "{{BASE_URL}}/partner-a/files/sourdough.pdf?signed_url_expires_in=1_hour&signature=9a8b7c6d5e"
+  }
+}

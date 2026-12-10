@@ -1,0 +1,20 @@
+{
+  "recipe_id": 9001,
+  "kind": "recipe",
+  "updated": "2026-11-20T08:00:00Z",
+  "status": "published",
+  "headline": "Banana Bread",
+  "ingredients": [
+    "3 ripe bananas",
+    "2 cups flour"
+  ],
+  "instructions": [
+    {
+      "text": "Mash the bananas",
+      "image": "{{BASE_URL}}/partner-b-cdn/img/9001-1.jpg?signed_url_expires_in=1_hour&signature=a71c0d"
+    },
+    {
+      "text": "Bake for 60 minutes"
+    }
+  ]
+}

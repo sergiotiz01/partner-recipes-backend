@@ -1,0 +1,17 @@
+{
+  "data": [
+    {
+      "recipe_id": 9003,
+      "kind": "pdf",
+      "updated": "2026-12-09T07:30:00Z",
+      "status": "archived"
+    },
+    {
+      "recipe_id": 9004,
+      "kind": "recipe",
+      "updated": "2026-12-09T09:15:00Z",
+      "status": "published"
+    }
+  ],
+  "cursor": null
+}

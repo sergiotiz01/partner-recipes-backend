@@ -1,0 +1,23 @@
+{
+  "id": "r1",
+  "type": "card",
+  "modified_at": "2026-11-02T14:31:07Z",
+  "name": "Pancakes",
+  "ingredients": [
+    {
+      "quantity": "2 cups",
+      "item": "flour"
+    },
+    {
+      "quantity": "2",
+      "item": "eggs"
+    }
+  ],
+  "steps": [
+    "Mix everything",
+    "Cook on a hot pan"
+  ],
+  "photo_urls": [
+    "{{BASE_URL}}/partner-a/files/pancakes-1.jpg?signed_url_expires_in=1_hour&signature=8f3a1c9e7b"
+  ]
+}
